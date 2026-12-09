@@ -77,9 +77,10 @@ A coding challenge to practice working with the DOM and manipulating HTML elemen
   - `getAttribute()`
   - `setAttribute()`
 
+
 ## 📁 Structure
 
-\`\`\`text
+```text
 16-The-Document-Object-Model-(DOM)/
 ├── README.md
 └── 16.2-DOM-Challenge-Starting-Files/
@@ -87,4 +88,4 @@ A coding challenge to practice working with the DOM and manipulating HTML elemen
         ├── index.html
         ├── index.js
         └── styles.css
-\`\`\`
+```
