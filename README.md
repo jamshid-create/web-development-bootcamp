@@ -22,7 +22,7 @@ This repository documents my learning journey and serves as a structured archive
 * [x] 14 - Introduction to Javascript ES6
 * [x] 15 - Intermediate Javascript
 * [x] 16 - The Document Object Model (DOM)
-* [ ] 17 - Boss Level Challenge 1 - The Dicee Game
+* [x] 17 - Boss Level Challenge 1 - The Dicee Game
 * [ ] 18 - Advanced Javascript and DOM Manipulation
 * [ ] 19 - jQuery
 * [ ] 20 - Boss Level Challenge 2 - The Simon Game
@@ -77,6 +77,8 @@ This repository documents my learning journey and serves as a structured archive
 * TinDog Startup Project
 
 * Capstone Project 2 - Personal Site
+
+* The Dicee Game
 
 ## 🎯 Goal
 
